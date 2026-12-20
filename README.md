@@ -30,6 +30,13 @@
 - [learn-programming-arabic](https://github.com/DarkSoul-96/learn-programming-arabic) — my own free step-by-step roadmap for Arabic speakers.
 - [Dark Code on YouTube](https://www.youtube.com/channel/UC-65KHjVFw-7qc2BodZEK3g) — my lessons: Python, Web, Cybersecurity, AI & UX, with Arabic subtitles.
 
+## Git & GitHub | جيت وجيت هب
+- [Pro Git book](https://git-scm.com/book/en/v2) by Scott Chacon & Ben Straub — the official free book; read chapters 1-3 first. / الكتاب الرسمي المجاني؛ ابدأ بالفصول 1-3.
+- [GitHub Skills](https://skills.github.com) by GitHub — hands-on interactive courses inside real repositories. / كورسات تفاعلية عملية جوه مستودعات حقيقية.
+- [Learn Git Branching](https://learngitbranching.js.org) by Peter Cottle — visual branching practice in the browser. / تدريب بصري على الفروع في المتصفح.
+- [Dark Code Git & GitHub course](https://www.youtube.com/playlist?list=PLC9fWGNg5tkc) — my own advanced, live-terminal course. / كورسي المتقدم بتفاعل حقيقي في التيرمينال.
+
+
 ## How to use this list | ازاي تستخدم القائمة
 Pick ONE path, finish its first project, then come back. Collecting links is not learning — building is.
 اختار طريق واحد، خلّص أول مشروع فيه، وبعدين ارجع. تجميع الروابط مش تعلّم — البناء هو التعلّم.
