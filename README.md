@@ -30,6 +30,9 @@
 - [learn-programming-arabic](https://github.com/DarkSoul-96/learn-programming-arabic) — my own free step-by-step roadmap for Arabic speakers.
 - [Dark Code on YouTube](https://www.youtube.com/channel/UC-65KHjVFw-7qc2BodZEK3g) — my lessons: Python, Web, Cybersecurity, AI & UX, with Arabic subtitles.
 
+## Practice | التدريب العملي
+- [Orikite](https://github.com/2092372408-pixel/Orikite) by the Orikite team — 13 built-in practice courses (English/Chinese), first Python lesson free without sign-in; note: the hosted AI tutor is a limited trial (1,000 AI credits once per account), the ongoing free part is the built-in practice library. Suggested by a team member in Discussion #3.
+
 ## How to use this list | ازاي تستخدم القائمة
 Pick ONE path, finish its first project, then come back. Collecting links is not learning — building is.
 اختار طريق واحد، خلّص أول مشروع فيه، وبعدين ارجع. تجميع الروابط مش تعلّم — البناء هو التعلّم.
